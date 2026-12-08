@@ -49,6 +49,7 @@
 ### ✍️ Writing
 
 - [Building a Redis Clone in Go](https://dev.to/saleh_enab/building-a-redis-clone-in-go-22)
+- [How to Turn your Database into a Bottleneck](https://dev.to/saleh_enab/how-to-turn-your-database-into-a-bottleneck-2hc0)
 
 ---
 
