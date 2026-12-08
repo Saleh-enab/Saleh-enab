@@ -6,7 +6,7 @@
 
 <p align="center">
   Egypt<br/>
-  Backend Developer at <b>Endorphins Art Labs</b> · Technical Supervisor at <b>Eyouth</b><br/>
+  Backend Developer at <b>Endorphins Art Labs</b><br/>
   B.Sc. Computer &amp; Control Systems Engineering, Mansoura University
 </p>
 
